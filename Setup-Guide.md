@@ -131,7 +131,7 @@ If you are using the `epico-rest` user, and its home directory is in `/home/epic
 		</IfModule>
 	</Directory>
 	```
-4. You can check whether the service is working trying to access http://127.0.0.1/epico-api using either a browser or through command line. The JSON answer should be something similar to the next:
+4. You can check whether the service is working trying to access `http://127.0.0.1/epico-api` using either a browser or through command line. The JSON answer should be something similar to the next:
 
 	```json
 	[
@@ -142,4 +142,13 @@ If you are using the `epico-rest` user, and its home directory is in `/home/epic
 			"domain_name": "BLUEPRINT Release 2016-08"
 		}
 	]
+	```
+	And if you access `http://127.0.0.1/epico-api/EPICO:2016-08`, the answer should be similar to next, in instantiated state:
+	```json
+	{
+		"domain_id": "EPICO:2016-08",
+		"release": "2016-08",
+		"is_instantiated": true,
+		"domain_name": "BLUEPRINT Release 2016-08"
+	}
 	```
