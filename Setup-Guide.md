@@ -131,7 +131,7 @@ If you are using the `epico-rest` user, and its home directory is in `/home/epic
 		</IfModule>
 	</Directory>
 	```
-4. You can check whether the service is working trying to access http://127.0.0.1/epico-api using either a browser or through command line. The answer should be something like:
+4. You can check whether the service is working trying to access http://127.0.0.1/epico-api using either a browser or through command line. The JSON answer should be something similar to the next:
 
 	```json
 	[
