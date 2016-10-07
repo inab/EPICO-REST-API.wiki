@@ -75,4 +75,14 @@ All the needed Perl module dependencies are explained in [INSTALL.md](/inab/EPIC
 cpan -i Dancer2 Plack::Middleware::CrossOrigin Plack::Middleware::Deflater FCGI
 ```
 
+## (Optional) Deploy the code
+
+If you want to use a separate deployment directory, you have to run next command line:
+
+```bash
+mkdir -p "${HOME}"/alt-directory
+cd "${HOME}"/EPICO-REST-API
+cp -dpr epico-rest.cgi epico-rest.fcgi epico-rest.psgi libs BP-Schema-tools config "${HOME}"/alt-directory
+```
+
 Next step is [EPICO REST API Setup](Setup Guide)
