@@ -1,5 +1,5 @@
 # EPICO REST API wiki
 This wiki has been created in order to provide all the installation instructions for EPICO REST API, as well as their dependencies, and its setup.
 
-1. [EPICO REST API Installation Guide (release 20160819)](Install-Guide (release 20160819)).
+1. [EPICO REST API Installation Guide (release 20160819)](Install-Guide_release_20160819).
 2. [EPICO REST API Setup Guide](Setup-Guide).
