@@ -1,4 +1,4 @@
-# EPICO REST API Installation Guide
+# EPICO REST API Installation Guide (release 20160819)
 ## Prerequisites
 In order to install and use BLUEPRINT / EPICO data loading scripts in a computer, next development tools are needed:
 
